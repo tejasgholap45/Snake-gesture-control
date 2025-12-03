@@ -5,7 +5,7 @@
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10+-orange.svg)](https://mediapipe.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**Created by Tuba Khan**
+**Created by Tejas Gholap**
 
 A classic Nokia Snake game controlled by hand gestures via webcam using MediaPipe and OpenCV. Experience the nostalgia of Nokia Snake with modern AI-powered gesture recognition!
 
@@ -189,7 +189,7 @@ This project is open source and available under the MIT License.
 
 **Created by Tuba Khan** :)
 
-- GitHub: [@tubakhxn](https://github.com/tubakhxn)
+- GitHub: [@tejasgholap](https://github.com/tejasgholap45)
 - A passionate developer creating innovative gaming experiences with AI and computer vision
 
 ## Credits
@@ -198,9 +198,10 @@ This project is open source and available under the MIT License.
 - **OpenCV** for computer vision capabilities  
 - **Pygame** for game development framework
 - Inspired by the classic **Nokia Snake** game
-- **Developed by Tuba Khan** - bringing classic games into the modern age with gesture control
+- **Developed by Tejas Gholap** - bringing classic games into the modern age with gesture control
 
 ---
 
 
 **Enjoy playing Nokia Snake with hand gestures! 🐍👋**
+
